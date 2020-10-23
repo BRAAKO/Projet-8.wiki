@@ -12,7 +12,7 @@ Points faibles :
 
 ### II. Utilisation de "Lighthouse" dans la console du navigateur Chrome
 
-<img src="TodoListMe1.png" />
+<img src="Documents/Projet-8/Soutenance-P8/Photos-audit/TodoListMe/TodoListMe1.png" alt="TodoListMe">
 
 Plusieurs catégories pour cet audit : 
 - Performance
