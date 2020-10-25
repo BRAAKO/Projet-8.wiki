@@ -1,5 +1,3 @@
-## **<u><div align="center">AUDIT DE PERFORMANCE D'UN SITE CONCURRENT</div></center></u>** 
-
 ### I. Benchmark
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/TodoListMe1.png" alt="TodoListMe">
