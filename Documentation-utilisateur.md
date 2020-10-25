@@ -1,7 +1,3 @@
-## **Documentation utilisateur de l’application**
-
-
-
 Cette application a pour objectif de créer des todos-list facilement, de manière lisible et optimisée.
 
 Elle permet de créer, de modifier et de supprimer un ou plusieurs todos.
