@@ -6,7 +6,7 @@ Voici un aperçu de l’application de base :
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Todos.png">
  
-1.	Comment créer un todo ?
+1. Comment créer un todo ?
 
 Pour créer un todo, cliquer dans la zone de texte où il est écrit « What Needs to be done ? ».
 Une fois dedans, vous pouvez entrer le texte que vous voulez.
@@ -24,7 +24,7 @@ Votre todo est désormais dans la liste des todos.
 -	Et plusieurs onglets (All / Active / Completed) qui correspondent aux todos que vous voulez afficher (Tous / Actifs / Complétés)
 
 
-2.	Comment modifier un todo ?
+2. Comment modifier un todo ?
 
 
 Pour modifier un todo, c’est très simple. Il vous faudra double cliquer sur un todo déjà existant. 
@@ -38,7 +38,7 @@ Puis, comme pour l’étape précédente, appuyez sur la touche de votre clavier
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Todos3.png">
 
 
-3.	Comment supprimer un todo ?
+3. Comment supprimer un todo ?
 
 
 Il existe plusieurs manières de supprimer des todos
@@ -47,7 +47,20 @@ La première consiste à placer le curseur de sa souris au bout de la ligne du t
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Todos4.png">
 
-La deuxième méthode consiste à supprimer toutes les todos qui ont été accomplies en cliquant sur « Clear completed » en étant dans la catégorie « Completed ».
+La deuxième méthode consiste à supprimer toutes les todos qui ont été accomplies en cliquant sur « Clear completed » en bas à droite de l'application. Il faut bien sûr que les todos soient complétés.
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Todo10.png">
+
 Attention, une fois les todos supprimés, vous ne pourrez pas revenir en arrière.
+
+4. Les différentes catégories des todos
+
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Todos5.png">
+
+Vos todos ont différents états ;
+- All (tout les todos)
+- Active (les todos qui doivent encore être réalisés)
+- Completed (les todos qui ont été complété et qui sont barré)
+
+4.1 "All"
+
