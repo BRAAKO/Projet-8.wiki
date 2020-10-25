@@ -1,5 +1,3 @@
-Documentation technique
-
 Intro
 -	MVC
 -	Langage utilisé
