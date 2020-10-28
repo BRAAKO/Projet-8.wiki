@@ -39,9 +39,13 @@ A. Performance
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Performance1.png" alt="Performance1">
 
-La note de la performance est égale à 58
+La note de la performance est égale à 58. Ce n'est pas très bon, il y a plusieurs choses pour améliorer cette performance.
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Performance2.png" alt="Performance2">
+
+Augmenter la rapidité : 
+- changer le format des images
+- supprimer les ressources qui bloquent le rendue.
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Performance3.png" alt="Performance3">
 
@@ -49,17 +53,35 @@ B. Accessibility
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Accessibility1.png" alt="Accessibility">
 
-59
+59% de réussite, c'est un point de plus que pour la performance.
+
+Plusieurs choses à améliorer :
+- ratio de contraste de premier plan et d'arrière plan insuffisant
+- images qui n'ont pas d'attribut [alt]
+- élément <html> qui n'ont pas d'attribut [lang]
+- éléments <frame> ou <iframe> n'ont pas de titres
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Accessibility2.png" alt="Accessibility2">
+
+Plusieurs points positifs : 
+- [id] unique
+- page bien structuré avec un titre et des repères
 
 C. Best Pratices
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Best-pratices1.png" alt="Best-pratices1">
 
-64
+La note monte un peu avec 64/100, la meilleure depuis le début.
+
+Pour améliorer cette note, les améliorations possibles sont : 
+- utiliser un HTTPS 
+- sécuriser les librairies JavaScript (4 vulnérabilités détectées)
+- améliorer la résolution des images
+- régler les erreurs dans la console
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Best-pratices2.png" alt="Best-pratices2">
+
+Ici, les côtés positifs.
 
 D. SEO
 
@@ -72,6 +94,12 @@ D. SEO
 E. Progressive Web App
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/PWA1.png" alt="PWA1">
+
+Non noté.
+
+Beaucoup de choses à revoir : 
+- charger l'application sur les mobiles (trop lente et non interactive).
+- problème de la sécurité (l'url n'utilise pas de HTTPS mais un HTTP classique, comme dit plus haut)
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/PWA2.png" alt="PWA2">
 
