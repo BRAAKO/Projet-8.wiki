@@ -1,4 +1,4 @@
-### I. Benchmark
+## I. Benchmark
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/TodoListMe1.png" alt="TodoListMe">
 
@@ -18,7 +18,12 @@ Points faibles :
 - Choix des couleurs / mise en page
 - Responsive du site
 
-### II. Utilisation de "Lighthouse" dans la console du navigateur Chrome
+## II. Utilisation de "Network" dans la console du navigateur Chrome
+
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Network1" alt="Network1">
+
+
+## III. Utilisation de "Lighthouse" dans la console du navigateur Chrome
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Global.png" alt="Global">
 
@@ -35,7 +40,7 @@ Les différentes catégories sont évaluées sur un total de 100 ;
 - 50-89 est en orange (correct)
 - 90-100 (performant / optimisé)
 
-A. Performance
+### A. Performance
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Performance1.png" alt="Performance1">
 
@@ -49,7 +54,7 @@ Augmenter la rapidité :
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Performance3.png" alt="Performance3">
 
-B. Accessibility
+### B. Accessibility
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Accessibility1.png" alt="Accessibility">
 
@@ -67,7 +72,7 @@ Plusieurs points positifs :
 - [id] unique
 - page bien structuré avec un titre et des repères
 
-C. Best Pratices
+### C. Best Pratices
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Best-pratices1.png" alt="Best-pratices1">
 
@@ -81,17 +86,31 @@ Pour améliorer cette note, les améliorations possibles sont :
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Best-pratices2.png" alt="Best-pratices2">
 
-Ici, les côtés positifs.
+Ici, les côtés positifs : 
+- librairies JavaScript
+- évite les APIs obsolètes
+- affiche des images avec un rapport hauteur / largeur correct
 
-D. SEO
+
+### D. SEO
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/SEO1.png" alt="SEO1">
 
-70
+Le SEO obtient la note de 70.
+
+Les points à améliorer sont : 
+- compatibilité mobile, que les utilisateurs ne doivent pas zoomer pour voir correctement l'affichage de la page
+- attribut [alt] pour les images
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/SEO2.png" alt="SEO2">
 
-E. Progressive Web App
+Pour les points positifs : 
+-  le document a un titre
+- les liens et le document ont une description
+- indexation de la page non bloquée
+
+
+### E. Progressive Web App
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/PWA1.png" alt="PWA1">
 
@@ -103,14 +122,29 @@ Beaucoup de choses à revoir :
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/PWA2.png" alt="PWA2">
 
-F. Publisher Ads
+### F. Publisher Ads
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Publisher-ads.png" alt="Publisher-ads">
 
-94
+Les pubs obtiennent la note de 94, ce qui est très bien. 
+Elles apparaissent très rapidement et ne gênent pas le déroulement de l'application.
 
-### III. Comparaison avec notre application
+## IV. Comparaison avec notre application
 
-### IV. Scaling
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Global2" alt="Global2">
 
-### V. Résumé
+Nous pouvons voir que notre application est mieux optimisée.
+
+En effet les scores de l'audit sont biens meilleures. Nous pouvons le voir grâce à la note de 100/100 en Performance (contrairement à 58/100 pour l'application TodoListMe) et de 93/100 dans les Bonnes Pratiques (contrairement à 64/100 pour TodoListMe).
+De plus, notre application ne comporte pas de pubs.
+
+## V. Résumé et conclusion
+
+Pour conclure cet audit de performance, nous pouvons constater plusieurs choses.
+
+D'après le benchmark, si nous comparons les deux applications de todos, nous pouvons voir que la notre est plus sobre, plus belle, épurée avec les fonctionnalités de base mais suffisantes. 
+TodoListMe elle fait le choix de trop surcharger son interface avec des fonctionnalités presque inutile, et le choix des couleurs n'est pas le meilleur choix possible. De plus, le côté responsive n'existe pas.
+
+D'après les outils de la console de Chrome, nous pouvons voir que notre application est bien mieux optimisé (100 contre 58), de même pour les pratiques (93 contre 64). 
+
+Notre application est donc meilleure sur tous les points.
