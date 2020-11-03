@@ -20,7 +20,7 @@ Points faibles :
 
 ## II. Utilisation de "Network" dans la console du navigateur Chrome
 
-<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Network1" alt="Network1">
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Network1.png" alt="Network1">
 
 
 ## III. Utilisation de "Lighthouse" dans la console du navigateur Chrome
@@ -131,7 +131,7 @@ Elles apparaissent très rapidement et ne gênent pas le déroulement de l'appli
 
 ## IV. Comparaison avec notre application
 
-<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Global2" alt="Global2">
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Global2.png" alt="Global2">
 
 Nous pouvons voir que notre application est mieux optimisée.
 
