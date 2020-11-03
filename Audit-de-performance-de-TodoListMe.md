@@ -135,7 +135,7 @@ Elles apparaissent très rapidement et ne gênent pas le déroulement de l'appli
 
 ## IV. Comparaison avec notre application
 
-<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Global2.png" alt="Global2">
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Gobal2.png" alt="Global2">
 
 Nous pouvons voir que notre application est mieux optimisée.
 
