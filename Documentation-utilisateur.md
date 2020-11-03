@@ -64,3 +64,20 @@ Vos todos ont différents états ;
 
 4.1 "All"
 
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Todos11.png">
+
+Dans la catégorie "All", l'application affiche tous les todos, que ça soit les todos encore à faire et ceux qui sont complétés.
+
+4.2 "Active"
+
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Todos7.png">
+
+Dans la catégorie "Active", l'application n'affiche que les todos qui sont encore à faire. 
+Les todos complétés ne sont pas affichés.
+
+4.3 "Completed"
+
+<img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Todos8.png">
+
+Dans la catégorie "Completed", l'application n'affiche que les todos qui sont complétés, barrés. 
+Les todos encore actifs et à faire ne sont pas affichés.
