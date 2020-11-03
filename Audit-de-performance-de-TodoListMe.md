@@ -22,7 +22,9 @@ Points faibles :
 
 <img src="https://github.com/BRAAKO/Projet-8/blob/master/TodoListMe/Network1.png" alt="Network1">
 
-L'application met 3,2 secondes pour s'afficher entièrement sur le navigateur.
+L'application met 3,4 secondes pour s'afficher entièrement sur le navigateur.
+
+Les images mettent un peu de temps à charger. Quelques améliorations sont à faire dessus.
 
 
 ## III. Utilisation de "Lighthouse" dans la console du navigateur Chrome
